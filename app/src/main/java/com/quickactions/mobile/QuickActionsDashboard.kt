@@ -191,11 +191,17 @@ fun QuickActionsDashboard(
     androidx.compose.runtime.DisposableEffect(cameraManager) {
         val callback = object : CameraManager.TorchCallback() {
             override fun onTorchModeChanged(cameraId: String, enabled: Boolean) {
-                if (cameraId == torchCameraId) torchEnabled = enabled
+                if (cameraId == torchCameraId) {
+                    torchEnabled = enabled
+                    FlashlightWidgetProvider.onTorchStateChanged(activity, enabled)
+                }
             }
 
             override fun onTorchModeUnavailable(cameraId: String) {
-                if (cameraId == torchCameraId) torchEnabled = false
+                if (cameraId == torchCameraId) {
+                    torchEnabled = false
+                    FlashlightWidgetProvider.onTorchStateChanged(activity, false)
+                }
             }
         }
         cameraManager.registerTorchCallback(callback, Handler(Looper.getMainLooper()))

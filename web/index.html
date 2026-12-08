@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="A browser companion to the Quick Actions Android app.">
+    <title>Quick Actions</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <p class="eyebrow">QUICK ACTIONS <span class="web-badge">WEB</span></p>
+          <h1>Your shortcuts,<br>one tap away.</h1>
+          <p id="dashboard-summary" class="summary"></p>
+        </div>
+        <button id="edit-dashboard" class="button button-outline" type="button">
+          <span aria-hidden="true">☷</span>
+          Edit
+        </button>
+      </header>
+
+      <p class="browser-notice">
+        Browser version: customize your dashboard and save web shortcuts here.
+        Phone settings like volume, brightness, Wi-Fi, Bluetooth, flashlight, and
+        Do Not Disturb can only be controlled by the Android app.
+      </p>
+
+      <section id="action-grid" class="action-grid" aria-label="Quick actions"></section>
+
+      <footer class="footer">
+        Web dashboard settings are saved in this browser. They do not sync with the Android app.
+      </footer>
+    </main>
+
+    <dialog id="customize-dialog" class="dialog" aria-labelledby="dialog-title">
+      <form id="customize-form" method="dialog" novalidate>
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">YOUR DASHBOARD</p>
+            <h2 id="dialog-title">Customize</h2>
+          </div>
+          <button id="close-dialog" class="icon-button" type="button" aria-label="Close">×</button>
+        </div>
+
+        <fieldset>
+          <legend>CONTROLS</legend>
+          <div id="action-options" class="option-list"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>WEB SHORTCUTS</legend>
+          <p class="field-help">Add websites for one-tap access. Use a full https:// or http:// address.</p>
+          <div id="bookmark-list" class="bookmark-list"></div>
+          <div class="shortcut-fields">
+            <label>
+              Name
+              <input id="shortcut-title" name="title" maxlength="40" autocomplete="off" placeholder="For example, Calendar">
+            </label>
+            <label>
+              Website URL
+              <input id="shortcut-url" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://example.com">
+            </label>
+            <button id="add-shortcut" class="button button-secondary" type="button">Add shortcut</button>
+          </div>
+        </fieldset>
+
+        <div class="dialog-actions">
+          <button id="cancel-dialog" class="button button-outline" type="button">Cancel</button>
+          <button class="button button-primary" type="submit">Save changes</button>
+        </div>
+      </form>
+    </dialog>
+
+    <p id="notice" class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

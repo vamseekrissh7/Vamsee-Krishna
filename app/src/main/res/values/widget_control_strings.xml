@@ -1,0 +1,27 @@
+<resources>
+    <string name="widget_turn_on">Turn on</string>
+    <string name="widget_turn_off">Turn off</string>
+    <string name="widget_unavailable">Unavailable</string>
+    <string name="widget_grant_access">Grant access</string>
+
+    <string name="widget_flashlight_title">Flashlight</string>
+    <string name="widget_flashlight_description">Tap to turn the flashlight on or off.</string>
+    <string name="widget_flashlight_toggle_description">Toggle flashlight</string>
+    <string name="widget_flashlight_turn_on">Tap to turn on the flashlight.</string>
+    <string name="widget_flashlight_turn_off">Tap to turn off the flashlight.</string>
+    <string name="widget_flashlight_permission">Open the app and allow camera access first.</string>
+    <string name="widget_flashlight_setup">Open app to set up</string>
+    <string name="widget_flashlight_open_app">Open Quick Actions to grant camera permission.</string>
+    <string name="widget_flashlight_no_flash">This device has no flashlight.</string>
+    <string name="widget_flashlight_camera_busy">The camera is busy. Close other camera users and try again.</string>
+
+    <string name="widget_ringer_title">Call mode</string>
+    <string name="widget_ringer_provider_description">Cycle calls between Ring, Vibrate, and Silent.</string>
+    <string name="widget_ringer_description">Call mode: %1$s.</string>
+    <string name="widget_ringer_toggle_description">Switch call ringer mode</string>
+    <string name="widget_ringer_initial_subtitle">Cycle Ring, Vibrate, and Silent.</string>
+    <string name="widget_ringer_initial_action">Change call mode</string>
+    <string name="widget_ringer_grant_access">Allow notification policy access to change call mode.</string>
+    <string name="widget_ringer_switch_to">Switch to %1$s</string>
+    <string name="widget_ringer_access_denied">Android denied access to change call mode.</string>
+</resources>
